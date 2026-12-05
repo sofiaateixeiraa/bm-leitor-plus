@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "gestao_biblioteca" "\0"
+            VALUE "FileDescription", "BM Leitor+" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "gestao_biblioteca" "\0"
+            VALUE "InternalName", "bm_leitor_plus" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "gestao_biblioteca.exe" "\0"
-            VALUE "ProductName", "gestao_biblioteca" "\0"
+            VALUE "OriginalFilename", "bm_leitor_plus.exe" "\0"
+            VALUE "ProductName", "BM Leitor+" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

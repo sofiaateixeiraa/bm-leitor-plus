@@ -1,4 +1,4 @@
-package com.example.gestao_biblioteca
+package com.example.bm_leitor_plus
 
 import io.flutter.embedding.android.FlutterActivity
 

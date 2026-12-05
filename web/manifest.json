@@ -1,11 +1,11 @@
 {
-    "name": "gestao_biblioteca",
-    "short_name": "gestao_biblioteca",
+    "name": "BM Leitor+",
+    "short_name": "BM Leitor+",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Aplicação de gestão de biblioteca.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
