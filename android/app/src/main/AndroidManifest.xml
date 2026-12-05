@@ -1,4 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Required in release builds to reach Supabase and the bibliographic APIs. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <application
         android:label="BM Leitor+"
         android:name="${applicationName}"
